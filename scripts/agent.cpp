@@ -4,6 +4,13 @@
 #include"Agente.h"
 using namespace std;
 
+//-----------------------------------------------------------------------------------------
+// This script implements the agent class which represents an individual. 
+// In the epidemic simulation, it manages each agent's epidemiological,state
+// and generates incubation and survival times using log-normal, it also 
+// provides getter and setter methods to access. Finally, update the agent's attributes.
+//-----------------------------------------------------------------------------------------
+
 //=========================================================
 // DEFAULT CONSTRUCTOR
 //=========================================================
